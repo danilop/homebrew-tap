@@ -1,6 +1,6 @@
 cask "walkalong" do
-  version "1.1.4"
-  sha256 "3cacb21f3a7b8027c4a3cebcb4ff4f935be6beda976c1d755282b9ebbea6833b"
+  version "1.1.5"
+  sha256 "adc1d78056b8156023d736b9fa3049ca112b6eecc787d376c7fc3cfa08f6c2fa"
 
   url "https://walkalong.danilop.net/download/Walkalong-#{version}.dmg?src=homebrew"
   name "Walkalong"
