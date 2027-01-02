@@ -1,6 +1,6 @@
 cask "maze-explorer" do
-  version "2.1.3"
-  sha256 "fc709726ebaf4962d5bf30d5e1bf9b817c68e2eb24ecf08dd0cfafe2bd928783"
+  version "2.1.4"
+  sha256 "e6f8cc81a6a63d8cc90ef9ff4061f6f0b90d5ac50899733b4eb82c9e81900540"
 
   url "https://maze.danilop.net/download/Maze-Explorer-#{version}.dmg?src=homebrew"
   name "Maze Explorer"
